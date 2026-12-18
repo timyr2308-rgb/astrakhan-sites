@@ -1,0 +1,191 @@
+﻿ДЕМОСАЙТЫ ДЛЯ АВТОСЕРВИСОВ  /  АСТРАХАНСКАЯ ОБЛАСТЬ
+17 декабря 2026 г.     20 мастерских     60 дизайнов
+
+Распакуйте архив целиком и откройте index.html в браузере. Сначала показаны новые 11 мастерских с номерами от 10 до 20. Кнопка «Только контакты» скрывает миниатюры, поиск находит организацию по названию, городу, улице и номеру телефона.
+
+Для отправки владельцу выберите один HTML из папки «Клиентам». Внутри только три варианта его мастерской и кнопки переключения. Для показа одного дизайна возьмите index.html из папки с номером сервиса и варианта. Например, 10/2/index.html содержит второй дизайн AutoDiagnost. Все фото и шрифты встроены. В браузере должен быть разрешён JavaScript. Просмотрщик файлов телефона может не запускать скрипты.
+
+Маршруты, карточки и карты Яндекса работают с интернетом. Маркер указывает расположение в справочнике, въезд нужно сверить. Для звонков и SMS требуется приложение на устройстве. Форма готовит черновик. Сообщение отправляет сам посетитель. Запрос не бронирует время и не уходит на сервер. Публикации и рассылки не проводились.
+
+ПРОВЕРКА КОНТАКТОВ
+
+В карточках новых сервисов от 10 до 20 есть телефон, часы работы и отзывы 2026 года. Пометок о прекращении работы не обнаружено. При поиске по названию, адресу и телефону не удалось найти собственный сайт. Без связи с владельцем нельзя гарантировать, что сайта нет и мастерская продолжает работать. Номер из справочника может не принимать сообщения в мессенджерах. Мастерские с 01 по 09 перенесены из исходного архива без новой проверки. Перед публикацией подтвердите название, адрес, услуги, время работы, стоимость и право на материалы у владельца.
+
+В трёх новых случаях использованы рабочие названия по адресу. В справочнике у них общие названия «Автосервис» или «Автомастерская». Они указаны ниже.
+
+01  Всё по-честному   /   Астрахань, 5-я Керченская, 4А/5   /   +7 927 662-01-33
+https://yandex.ru/maps/org/avtokompleks_vsyo_po_chestnomu/168324736969/
+Уточнить корпус и въезд на территорию.
+
+02  Подковка   /   Астрахань, Адмирала Нахимова, 233Б   /   +7 927 555-67-30
+https://astrahan.nashaspravka.ru/phone-79275556730
+Сверить название и номер с владельцем.
+
+03  Русь   /   Астрахань, Чкалова, 139   /   +7 927 553-91-90
+https://yandex.ru/maps/org/rus/120177562506/
+Цена в 2ГИС датирована 10.07.2025. Уточнить перед публикацией.
+
+04  Ars_proservice   /   Астрахань, Адмирала Нахимова, 70В/3   /   +7 937 907-28-28
+https://totadres.ru/astrahan/org/ars_proservice/1937425
+
+05  CustomGarageService   /   Астрахань, Адмирала Нахимова, 235/1   /   +7 960 863-04-01
+https://spravkaru.info/astrahan/company/customgarageservice-avtocentr
+
+06  NGK   /   Астрахань, Коновалова, 14Г   /   +7 988 072-40-70
+https://astrahan.spravker.ru/avtoservisy-avtotehcentry/avtoservis-ngk.htm
+
+07  На Керченской   /   Астрахань, 5-я Керченская, 12Б   /   +7 927 662-51-00
+https://urbanplaces.su/ru_astrahanskaya-oblast/astrahan-gorodskoj-okrug-astrahan/card-3999044-avtoservis
+
+08  На Нахимова   /   Астрахань, Адмирала Нахимова, 269Б   /   +7 960 856-39-33
+https://totadres.ru/astrahan/org/avtoservis/1939318
+
+09  На Заводской   /   Астрахань, Заводская площадь, 94А   /   +7 903 349-04-92
+https://astrahan.spravker.ru/shinomontazh/shinomontazhnaya-masterskaya5.htm
+
+10  AutoDiagnost   /   Астрахань, Вокзальный проезд, 3Б/2   /   +7 927 071-13-64
+https://yandex.ru/maps/org/autodiagnost/160035411263/
+Карточка «AutoDiagnost». Отзыв от 24.07.2026   https://yandex.ru/maps/org/autodiagnost/160035411263/reviews/
+Маршрут   https://yandex.ru/maps/?rtext=~46.364967,48.055592&rtt=auto
+Варианты   Осциллограф   /   Индикатор   /   Контакт
+Прайс в Яндекс Картах помечен как устаревший. Цены не показаны.
+
+11  Люкс-Кар   /   Астрахань, Украинская, 3, лит. 1   /   +7 937 828-33-77
+https://yandex.ru/maps/org/lyuks_kar/163255187746/
+Карточка «Люкс-Кар». Отзыв от 14.09.2026   https://yandex.ru/maps/org/lyuks_kar/163255187746/reviews/
+Маршрут   https://yandex.ru/maps/?rtext=~46.358347,48.117136&rtt=auto
+Варианты   Отражение   /   Мастерская цвета   /   Грань
+Корпус в Яндекс Картах и 2ГИС различается. Уточнить заезд у мастера.
+
+12  На Цимлянской   /   Астрахань, Цимлянская, 18   /   +7 927 550-00-41
+https://yandex.ru/maps/org/avtoservis/145804448770/
+Карточка «Автосервис». Отзыв от 30.05.2026   https://yandex.ru/maps/org/avtoservis/145804448770/reviews/
+Маршрут   https://yandex.ru/maps/?rtext=~46.328643,48.035047&rtt=auto
+Варианты   Бокс   /   Траектория   /   Механика
+В карточке «Автосервис». Варианты названы по улице.
+
+13  На Автозаправочной   /   Астрахань, Автозаправочная, 5А   /   +7 927 072-72-27
+https://yandex.ru/maps/org/avtoservis/204669865177/
+Карточка «Автосервис». Отзыв от 30.06.2026   https://yandex.ru/maps/org/avtoservis/204669865177/reviews/
+Маршрут   https://yandex.ru/maps/?rtext=~46.402292,48.105304&rtt=auto
+Варианты   Переход   /   Поток   /   Газовая система
+В карточке «Автосервис». Уточнить торговое название мастерской ГБО.
+
+14  Есаул   /   Астрахань, 3-я Зеленгинская, 15   /   +7 996 505-36-32
+https://yandex.ru/maps/org/yesaul/1706680574/
+Карточка «Есаул». Отзыв от 07.01.2026   https://yandex.ru/maps/org/yesaul/1706680574/reviews/
+Маршрут   https://yandex.ru/maps/?rtext=~46.352522,48.081415&rtt=auto
+Варианты   Малярная   /   Линия кузова   /   Красный лак
+
+15  АвтоДворик   /   Ахтубинск, Димитрова, 4   /   +7 988 077-88-79
+https://yandex.ru/maps/org/avtodvorik/217561739935/
+Карточка «АвтоДворик». Отзыв от 29.07.2026   https://yandex.ru/maps/org/avtodvorik/217561739935/reviews/
+Маршрут   https://yandex.ru/maps/?rtext=~48.284920,46.157029&rtt=auto
+Варианты   Рядом   /   Пит-стоп   /   Путевой лист
+В открытом прайсе есть масло и заказ запчастей. Тарифов на работы нет.
+
+16  АвтоМан   /   Ахтубинск, 2-я Железнодорожная, 7   /   +7 988 599-12-34
+https://yandex.ru/maps/org/avtoman/147957778742/
+Карточка «АвтоМан». Отзыв от 05.08.2026   https://yandex.ru/maps/org/avtoman/147957778742/reviews/
+Маршрут   https://yandex.ru/maps/?rtext=~48.291433,46.172036&rtt=auto
+Варианты   В мастерской   /   Механизм   /   Дальний свет
+
+17  Автомеханик   /   Ахтубинск, Гагарина, 24   /   +7 962 755-98-28
+https://yandex.ru/maps/org/avtomekhanik/46172630337/
+Карточка «Автомеханик». Отзыв от 12.02.2026   https://yandex.ru/maps/org/avtomekhanik/46172630337/reviews/
+Маршрут   https://yandex.ru/maps/?rtext=~48.298694,46.158698&rtt=auto
+Варианты   Гараж   /   Мастер   /   Сцепление
+
+18  Gараж   /   Капустин Яр, Улица Энгельса   /   +7 917 083-32-26
+https://yandex.ru/maps/org/garazh/197374677383/
+Карточка «Gараж». Отзыв от 17.09.2026   https://yandex.ru/maps/org/garazh/197374677383/reviews/
+Маршрут   https://yandex.ru/maps/?rtext=~48.575204,45.735599&rtt=auto
+Варианты   Мобильная помощь   /   Ориентир   /   Местный сервис
+В карточке нет номера дома. Маркер взят из карточки мастерской.
+
+19  Castom_Servise30   /   Харабали, Электрическая, 2   /   +7 927 576-93-53
+https://yandex.ru/maps/org/castom_servise30/69914307225/
+Карточка «Castom_Servise30». Отзыв от 25.11.2026   https://yandex.ru/maps/org/castom_servise30/69914307225/reviews/
+Маршрут   https://yandex.ru/maps/?rtext=~47.418993,47.234635&rtt=auto
+Варианты   Стерео   /   Кузов и звук   /   Ночная смена
+
+20  Мастерская в Садовом   /   Харабали, Садовый переулок, 27   /   +7 917 098-86-28
+https://yandex.ru/maps/org/avtomasterskaya/4337501502/
+Карточка «Автомастерская». Отзыв от 26.11.2026   https://yandex.ru/maps/org/avtomasterskaya/4337501502/reviews/
+Маршрут   https://yandex.ru/maps/?rtext=~47.404174,47.278414&rtt=auto
+Варианты   Мастерская   /   Сварка   /   Сервисная книга
+В карточке «Автомастерская». Варианты названы по переулку.
+
+ПРАЙСЫ
+
+В новых макетах нет неподтверждённых сумм. У AutoDiagnost в старой карточке указаны 1 000 ₽ за компьютерную диагностику и 1 000 ₽ за опрессовку дымогенератором. В справочнике есть предупреждение об устаревших ценах. В прайсах АвтоДворика и автомастерской в Садовом есть товары или заказ запчастей. Эти суммы не относятся к ремонту. По остальным новым сервисам актуальных цен на работы найти не удалось.
+AutoDiagnost   https://yandex.ru/maps/org/autodiagnost/160035411263/prices/
+АвтоДворик   https://yandex.ru/maps/org/avtodvorik/217561739935/prices/
+Мастерская в Садовом   https://yandex.ru/maps/org/avtomasterskaya/4337501502/prices/
+Русь   https://2gis.ru/astrakhan/firm/1126428187978039/tab/prices   Указан прайс от 10.07.2025. Уточнить до публикации.
+
+МАТЕРИАЛЫ
+
+Иллюстративные фотографии Pexels   https://www.pexels.com/license/
+Это примеры, предоставленных владельцами фото нет. Шрифты Google Fonts. Тексты лицензий в папке licenses.
+
+01/1/index.html   https://www.pexels.com/photo/3807517/
+01/2/index.html   https://www.pexels.com/photo/170811/
+01/3/index.html   https://www.pexels.com/photo/4489732/
+02/1/index.html   https://www.pexels.com/photo/210019/
+02/2/index.html   https://www.pexels.com/photo/3806249/
+02/3/index.html   https://www.pexels.com/photo/3807319/
+03/1/index.html   https://www.pexels.com/photo/4489765/
+03/2/index.html   https://www.pexels.com/photo/244206/
+03/3/index.html   https://www.pexels.com/photo/6870332/
+04/1/index.html   https://www.pexels.com/photo/3802510/
+04/2/index.html   https://www.pexels.com/photo/3807329/
+04/3/index.html   https://www.pexels.com/photo/3802508/
+05/1/index.html   https://www.pexels.com/photo/4489749/
+05/2/index.html   https://www.pexels.com/photo/909907/
+05/3/index.html   https://www.pexels.com/photo/358070/
+06/1/index.html   https://www.pexels.com/photo/120049/
+06/2/index.html   https://www.pexels.com/photo/4489702/
+06/3/index.html   https://www.pexels.com/photo/112460/
+07/1/index.html   https://www.pexels.com/photo/6873086/
+07/2/index.html   https://www.pexels.com/photo/1402787/
+07/3/index.html   https://www.pexels.com/photo/6870320/
+08/1/index.html   https://www.pexels.com/photo/1007410/
+08/2/index.html   https://www.pexels.com/photo/4489794/
+08/3/index.html   https://www.pexels.com/photo/1335077/
+09/1/index.html   https://www.pexels.com/photo/3806288/
+09/2/index.html   https://www.pexels.com/photo/3806252/
+09/3/index.html   https://www.pexels.com/photo/3807386/
+10/1/index.html   https://www.pexels.com/photo/4116193/   https://www.pexels.com/photo/15492981/
+10/2/index.html   https://www.pexels.com/photo/10959173/   https://www.pexels.com/photo/4116224/
+10/3/index.html   https://www.pexels.com/photo/13302056/   https://www.pexels.com/photo/41253526/
+11/1/index.html   https://www.pexels.com/photo/37208702/   https://www.pexels.com/photo/31192010/
+11/2/index.html   https://www.pexels.com/photo/18695443/   https://www.pexels.com/photo/35756043/
+11/3/index.html   https://www.pexels.com/photo/19341587/   https://www.pexels.com/photo/19821955/
+12/1/index.html   https://www.pexels.com/photo/8986101/   https://www.pexels.com/photo/6870300/
+12/2/index.html   https://www.pexels.com/photo/4692095/   https://www.pexels.com/photo/8985666/
+12/3/index.html   https://www.pexels.com/photo/20095286/   https://www.pexels.com/photo/33247260/
+13/1/index.html   https://www.pexels.com/photo/9545747/   https://www.pexels.com/photo/41253526/
+13/2/index.html   https://www.pexels.com/photo/9212878/   https://www.pexels.com/photo/8985860/
+13/3/index.html   https://www.pexels.com/photo/8985915/   https://www.pexels.com/photo/8478213/
+14/1/index.html   https://www.pexels.com/photo/14334522/   https://www.pexels.com/photo/31138746/
+14/2/index.html   https://www.pexels.com/photo/37208720/   https://www.pexels.com/photo/15500386/
+14/3/index.html   https://www.pexels.com/photo/12147179/   https://www.pexels.com/photo/10051254/
+15/1/index.html   https://www.pexels.com/photo/6870311/   https://www.pexels.com/photo/13627457/
+15/2/index.html   https://www.pexels.com/photo/17429096/   https://www.pexels.com/photo/29284960/
+15/3/index.html   https://www.pexels.com/photo/13627457/   https://www.pexels.com/photo/8986175/
+16/1/index.html   https://www.pexels.com/photo/8985616/   https://www.pexels.com/photo/37177077/
+16/2/index.html   https://www.pexels.com/photo/37177077/   https://www.pexels.com/photo/8985606/
+16/3/index.html   https://www.pexels.com/photo/35508367/   https://www.pexels.com/photo/8985519/
+17/1/index.html   https://www.pexels.com/photo/8985672/   https://www.pexels.com/photo/8986147/
+17/2/index.html   https://www.pexels.com/photo/8985917/   https://www.pexels.com/photo/12765661/
+17/3/index.html   https://www.pexels.com/photo/8986175/   https://www.pexels.com/photo/3807695/
+18/1/index.html   https://www.pexels.com/photo/10358239/   https://www.pexels.com/photo/10490610/
+18/2/index.html   https://www.pexels.com/photo/10490610/   https://www.pexels.com/photo/5707126/
+18/3/index.html   https://www.pexels.com/photo/5707126/   https://www.pexels.com/photo/8986040/
+19/1/index.html   https://www.pexels.com/photo/31727875/   https://www.pexels.com/photo/11774064/
+19/2/index.html   https://www.pexels.com/photo/29198141/   https://www.pexels.com/photo/13010634/
+19/3/index.html   https://www.pexels.com/photo/17880454/   https://www.pexels.com/photo/7854100/
+20/1/index.html   https://www.pexels.com/photo/8986040/   https://www.pexels.com/photo/6870299/
+20/2/index.html   https://www.pexels.com/photo/7367864/   https://www.pexels.com/photo/33559313/
+20/3/index.html   https://www.pexels.com/photo/8985666/   https://www.pexels.com/photo/8478249/
